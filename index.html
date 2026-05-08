@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-Mole - Tap Fast, Score Big</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #F0F4F8;
+            color: #333;
+            line-height: 1.6;
+        }
+        .hero {
+            background: linear-gradient(135deg, #3E2723 0%, #5D4037 45%, #66BB6A 100%);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px 48px;
+        }
+        .hero h1 {
+            font-size: 42px;
+            font-weight: 800;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .hero h1 span { color: #FFD54F; }
+        .hero .subtitle {
+            font-size: 20px;
+            color: #FFE0B2;
+            font-weight: 400;
+            margin-bottom: 24px;
+        }
+        .hero .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.14);
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #FFF3E0;
+        }
+        .screenshots-section {
+            padding: 48px 20px;
+            text-align: center;
+        }
+        .screenshots-section h2 {
+            font-size: 28px;
+            color: #3E2723;
+            margin-bottom: 32px;
+        }
+        .screenshots-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 14px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .screenshot-card {
+            background: #fff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        .screenshot-card:hover { transform: translateY(-4px); }
+        .screenshot-card img {
+            width: 100%;
+            display: block;
+            aspect-ratio: 9 / 19.5;
+            object-fit: cover;
+        }
+        .screenshot-card .label {
+            padding: 8px 12px;
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            font-weight: 500;
+        }
+        .features-section {
+            padding: 48px 20px;
+            background: #fff;
+        }
+        .features-section .inner { max-width: 720px; margin: 0 auto; }
+        .features-section h2 {
+            font-size: 28px;
+            color: #3E2723;
+            margin-bottom: 24px;
+            text-align: center;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+        @media (max-width: 600px) { .features-grid { grid-template-columns: 1fr; } }
+        .feature-item {
+            background: #FFF8E1;
+            border: 1px solid #FFE0B2;
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .feature-item h3 { color: #E65100; font-size: 16px; margin-bottom: 6px; }
+        .feature-item p { color: #555; font-size: 14px; }
+        .description-section { padding: 48px 20px; }
+        .description-section .inner {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .description-section h2 { font-size: 24px; color: #3E2723; margin-bottom: 16px; }
+        .description-section p { margin-bottom: 14px; color: #444; }
+        .description-section p:last-child { margin-bottom: 0; }
+        .info-box {
+            background: #3E2723;
+            color: #fff;
+            padding: 36px 20px;
+            text-align: center;
+        }
+        .info-box h3 { font-size: 20px; margin-bottom: 16px; color: #FFD54F; }
+        .info-box .info-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+        .info-box .info-item { text-align: center; min-width: 92px; }
+        .info-box .info-item strong { display: block; color: #FFD54F; font-size: 13px; margin-bottom: 4px; }
+        .info-box .info-item span { font-size: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>WHACK-A-<span>MOLE</span></h1>
+        <p class="subtitle">Tap Fast. Avoid Bombs. Build Combos.</p>
+        <div class="badge">A Quick Reaction Arcade Game for Offline Fun</div>
+    </div>
+
+    <div class="screenshots-section">
+        <h2>Gameplay</h2>
+        <div class="screenshots-grid">
+            <div class="screenshot-card">
+                <img src="screenshots_65/screenshot_04.png" alt="Mole Types">
+            </div>
+            <div class="screenshot-card">
+                <img src="screenshots_65/screenshot_02.png" alt="Tap Moles">
+            </div>
+            <div class="screenshot-card">
+                <img src="screenshots_65/screenshot_01.png" alt="Main Menu">
+            </div>
+            <div class="screenshot-card">
+                <img src="screenshots_65/screenshot_03.png" alt="Score Challenge">
+            </div>
+        </div>
+    </div>
+
+    <div class="features-section">
+        <div class="inner">
+            <h2>Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3>Fast Tap Controls</h3>
+                    <p>Simple one-touch gameplay makes every round easy to start and satisfying to master.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Four Mole Types</h3>
+                    <p>Hit normal and golden moles, double-tap helmet moles, and stay away from bombs.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Combo Scoring</h3>
+                    <p>Chain successful hits to build multipliers and push your score higher before time runs out.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>30-Second Rounds</h3>
+                    <p>Quick arcade sessions are perfect for short breaks and replayable score challenges.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>Level Goals</h3>
+                    <p>Each level gives you a score target, encouraging faster reactions and cleaner accuracy.</p>
+                </div>
+                <div class="feature-item">
+                    <h3>100% Offline</h3>
+                    <p>No login, no ads, no in-app purchases, and no data collection. Just tap and play.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="description-section">
+        <div class="inner">
+            <h2>About the Game</h2>
+            <p>Whack-a-Mole is a classic casual arcade game built around fast reactions and simple tap controls. Moles pop out from a lively 3×3 field, and every second matters as you race to reach the target score.</p>
+            <p>Normal moles reward steady timing, golden moles give bonus points, helmet moles need two hits, and bombs punish careless taps. The mix of risk, speed, and combo scoring keeps each 30-second round energetic.</p>
+            <p>The game runs fully offline and is designed for quick, lightweight play sessions on iPhone.</p>
+        </div>
+    </div>
+
+    <div class="info-box">
+        <h3>App Information</h3>
+        <div class="info-grid">
+            <div class="info-item">
+                <strong>Genre</strong>
+                <span>Casual / Arcade</span>
+            </div>
+            <div class="info-item">
+                <strong>Compatibility</strong>
+                <span>iOS 13.0+</span>
+            </div>
+            <div class="info-item">
+                <strong>Age Rating</strong>
+                <span>4+</span>
+            </div>
+            <div class="info-item">
+                <strong>Version</strong>
+                <span>1.0</span>
+            </div>
+            <div class="info-item">
+                <strong>Bundle ID</strong>
+                <span>com.wam.app</span>
+            </div>
+            <div class="info-item">
+                <strong>Privacy</strong>
+                <span>No Data Collection</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
